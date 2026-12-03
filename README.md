@@ -23,7 +23,8 @@ usam a mesma topologia; muda a configuração (na B2, há ainda três PCs com na
 
 Este repositório tem **os scripts** que montaram as etapas, executaram os ensaios e analisaram os resultados,
 **os dados** obtidos e **os projetos do GNS3** de cada etapa: a topologia e as configurações dos equipamentos aqui,
-e os projetos portáteis completos como anexos da release. Não inclui as imagens dos equipamentos.
+e os projetos portáteis completos como anexos da [release v1.0](https://github.com/helio-andrade/iesb-ee-tcc/releases/tag/v1.0).
+Não inclui as imagens dos equipamentos.
 
 ## Estrutura
 
@@ -36,7 +37,7 @@ gns3/etapa-*/       topologia do GNS3 (.gns3) e configuração de cada equipamen
 imagens/            Dockerfiles dos contêineres do laboratório (host, servidor e provedor)
 ```
 
-Anexos da release (fora do Git, pelo tamanho): `TCC-etapa-0.gns3project`, `TCC-etapa-A.gns3project`,
+Anexos da release v1.0 (fora do Git, pelo tamanho; os projetos não mudaram nas versões seguintes): `TCC-etapa-0.gns3project`, `TCC-etapa-A.gns3project`,
 `TCC-etapa-B1.gns3project` e `TCC-etapa-B2.gns3project`, projetos portáteis do GNS3 exportados sem as imagens.
 
 ## Reproduzir a análise estatística
@@ -47,7 +48,18 @@ Só a análise pode ser refeita sem o laboratório: ela parte dos dados brutos d
 python scripts/analisar.py                       # resumo de cada bateria (média, desvio, p95, IC 95%)
 python scripts/analisar.py --comparar 0 A        # teste de Welch com ajuste de Holm: etapa A em relação à 0
 python scripts/conferir_scipy.py                 # refaz todos os testes com o SciPy e compara
+python scripts/tabela6.py                        # refaz a Tabela 6 do artigo a partir dos dados brutos
 ```
+
+O `tabela6.py` grava `dados/analise/tabela6.md` (a tabela como no artigo), `tabela6.csv` (cada valor com o p ajustado
+por Holm em relação à etapa anterior) e `tabela6_repeticoes.csv`, uma planilha com os 30 valores de cada repetição dos
+indicadores de desempenho, para conferir as médias em qualquer planilha eletrônica.
+
+Cada par de etapas tem 356 métricas (Tabela 5 do artigo), 89 por caminho: média, p95 e perda do RTT; vazão e retransmissões do TCP; vazão,
+jitter e perda do UDP em cada um dos quatro tamanhos; e a CPU de 12 equipamentos em cada um desses seis testes. O p95
+do RTT de uma repetição é o 19º menor dos 20 RTTs do fping (posto mais próximo, sem os pacotes perdidos), e a tabela
+do artigo mostra a média dos 30 valores; a coluna `p95` de `etapa-*_desempenho.csv` é outra estatística (o percentil
+95 entre as 30 repetições).
 
 As comparações publicadas em `dados/analise` são estas nove:
 
@@ -122,6 +134,8 @@ Por etapa, a partir de dois hosts considerados comprometidos (`HOST-INVADIDO`, n
 - `comparacao_*.csv`: para cada uma das 356 métricas do par de etapas, a diferença, o IC 95% da diferença, t, graus
   de liberdade, p, p ajustado por Holm e a decisão a 5%.
 - `conferencia_scipy.csv` e `.md`: resultado da conferência independente com o SciPy.
+- `tabela6.md`, `tabela6.csv` e `tabela6_repeticoes.csv`: a Tabela 6 do artigo e os valores de cada repetição
+  (versão 1.1).
 - Os `.md` trazem as mesmas tabelas em formato legível.
 
 ## Reproduzir o laboratório
@@ -144,7 +158,7 @@ As imagens dos contêineres são geradas na GNS3 VM com `docker build -t tcc-hos
 ### Opção 1: abrir os projetos prontos
 
 Com as imagens instaladas, importe no GNS3 (*File → Import portable project*) o `.gns3project` da etapa, anexado à
-release. Cada projeto traz os discos dos equipamentos já configurados. No projeto da B2, os três PCs com navegador
+release v1.0. Cada projeto traz os discos dos equipamentos já configurados. No projeto da B2, os três PCs com navegador
 (`PC-NAV-*`) ficaram desligados durante as medições.
 
 ### Opção 2: montar com os scripts
@@ -159,7 +173,7 @@ Os scripts falam com o controlador do GNS3 e com a GNS3 VM (endereço na variáv
    para a B2, e `montar_etapaB2.py` configura o IPsec.
 4. Em cada etapa: `ensaio.py --projeto TCC-etapa-X --etapa X --reps 30` (desempenho),
    `seguranca.py --projeto TCC-etapa-X --etapa X` (segurança) e, nas etapas B, `medir_portal.py` (autenticação).
-5. `analisar.py` e `conferir_scipy.py` (estatística).
+5. `analisar.py`, `conferir_scipy.py` e `tabela6.py` (estatística e Tabela 6).
 
 `gns3lab.py` reúne as funções comuns; `rotulos_etapas.py` e `rotulos_ip.py` só escrevem anotações no desenho do
 GNS3, para as figuras. Em `gns3/etapa-*/configuracoes` estão a configuração final de cada equipamento (`.cfg` dos
@@ -186,5 +200,5 @@ Código e configurações (`scripts/`, `gns3/`, `imagens/`): licença MIT (arqui
 
 Veja `CITATION.cff`, ou cite o artigo e este repositório:
 
-> H. A. da Silva Júnior, *Zero Trust em rede corporativa: scripts e dados*, versão 1.0, 2026. [Online].
+> H. A. da Silva Júnior, *Zero Trust em rede corporativa: scripts e dados*, versão 1.1, 2026. [Online].
 > Disponível: https://github.com/helio-andrade/iesb-ee-tcc

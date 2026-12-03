@@ -1,0 +1,83 @@
+indicador,etapa,origem,n,valor,p_holm_vs_etapa_anterior
+TCP na LAN (Mbit/s),0,LAN-matriz|tcp||vazao_mbps,30,160.4753,
+TCP na LAN (Mbit/s),A,LAN-matriz|tcp||vazao_mbps,30,142.5788,5.886e-11
+TCP na LAN (Mbit/s),B1,LAN-matriz|tcp||vazao_mbps,30,79.0269,1.994e-53
+TCP na LAN (Mbit/s),B2,LAN-matriz|tcp||vazao_mbps,30,78.9312,1
+"RTT na LAN, média / p95 (ms)",0,LAN-matriz|latencia||rtt_medio_ms,30,3.6361,
+"RTT na LAN, média / p95 (ms)",0,LAN-matriz|latencia||rtt_p95_ms,30,4.7463,
+"RTT na LAN, média / p95 (ms)",A,LAN-matriz|latencia||rtt_medio_ms,30,3.9666,1
+"RTT na LAN, média / p95 (ms)",A,LAN-matriz|latencia||rtt_p95_ms,30,5.1617,0.2374
+"RTT na LAN, média / p95 (ms)",B1,LAN-matriz|latencia||rtt_medio_ms,30,5.1501,0.05263
+"RTT na LAN, média / p95 (ms)",B1,LAN-matriz|latencia||rtt_p95_ms,30,7.3940,8.776e-06
+"RTT na LAN, média / p95 (ms)",B2,LAN-matriz|latencia||rtt_medio_ms,30,5.0576,1
+"RTT na LAN, média / p95 (ms)",B2,LAN-matriz|latencia||rtt_p95_ms,30,7.5420,1
+UDP 64 B na LAN (Mbit/s),0,LAN-matriz|udp|64|vazao_mbps,30,12.7873,
+UDP 64 B na LAN (Mbit/s),A,LAN-matriz|udp|64|vazao_mbps,30,10.4273,5.265e-07
+UDP 64 B na LAN (Mbit/s),B1,LAN-matriz|udp|64|vazao_mbps,30,4.0657,3.836e-22
+UDP 64 B na LAN (Mbit/s),B2,LAN-matriz|udp|64|vazao_mbps,30,4.3132,1
+TCP matriz–filial 1 / 2 (Mbit/s),0,matriz-filial1|tcp||vazao_mbps,30,18.9896,
+TCP matriz–filial 1 / 2 (Mbit/s),0,matriz-filial2|tcp||vazao_mbps,30,9.3221,
+TCP matriz–filial 1 / 2 (Mbit/s),A,matriz-filial1|tcp||vazao_mbps,30,18.9685,1
+TCP matriz–filial 1 / 2 (Mbit/s),A,matriz-filial2|tcp||vazao_mbps,30,9.3207,1
+TCP matriz–filial 1 / 2 (Mbit/s),B1,matriz-filial1|tcp||vazao_mbps,30,18.9836,1
+TCP matriz–filial 1 / 2 (Mbit/s),B1,matriz-filial2|tcp||vazao_mbps,30,9.3259,1
+TCP matriz–filial 1 / 2 (Mbit/s),B2,matriz-filial1|tcp||vazao_mbps,30,18.2030,9.02e-55
+TCP matriz–filial 1 / 2 (Mbit/s),B2,matriz-filial2|tcp||vazao_mbps,30,9.0169,2.829e-52
+TCP filial 1–filial 2 (Mbit/s),0,filial1-filial2|tcp||vazao_mbps,30,9.2939,
+TCP filial 1–filial 2 (Mbit/s),A,filial1-filial2|tcp||vazao_mbps,30,9.0619,1
+TCP filial 1–filial 2 (Mbit/s),B1,filial1-filial2|tcp||vazao_mbps,30,9.2955,1
+TCP filial 1–filial 2 (Mbit/s),B2,filial1-filial2|tcp||vazao_mbps,30,8.9050,1.85e-37
+RTT matriz–filial 1 / 2 (ms),0,matriz-filial1|latencia||rtt_medio_ms,30,29.5237,
+RTT matriz–filial 1 / 2 (ms),0,matriz-filial2|latencia||rtt_medio_ms,30,69.2700,
+RTT matriz–filial 1 / 2 (ms),A,matriz-filial1|latencia||rtt_medio_ms,30,29.4994,1
+RTT matriz–filial 1 / 2 (ms),A,matriz-filial2|latencia||rtt_medio_ms,30,69.8157,1
+RTT matriz–filial 1 / 2 (ms),B1,matriz-filial1|latencia||rtt_medio_ms,30,27.4805,0.1174
+RTT matriz–filial 1 / 2 (ms),B1,matriz-filial2|latencia||rtt_medio_ms,30,67.9838,0.2173
+RTT matriz–filial 1 / 2 (ms),B2,matriz-filial1|latencia||rtt_medio_ms,30,27.8198,1
+RTT matriz–filial 1 / 2 (ms),B2,matriz-filial2|latencia||rtt_medio_ms,30,67.5403,1
+RTT filial 1–filial 2 (ms),0,filial1-filial2|latencia||rtt_medio_ms,30,89.6444,
+RTT filial 1–filial 2 (ms),A,filial1-filial2|latencia||rtt_medio_ms,30,89.4239,1
+RTT filial 1–filial 2 (ms),B1,filial1-filial2|latencia||rtt_medio_ms,30,88.3371,1
+RTT filial 1–filial 2 (ms),B2,filial1-filial2|latencia||rtt_medio_ms,30,89.3495,1
+UDP 64 B matriz–filial 2: vazão (Mbit/s) / perda,0,matriz-filial2|udp|64|vazao_mbps,30,5.1576,
+UDP 64 B matriz–filial 2: vazão (Mbit/s) / perda,0,matriz-filial2|udp|64|perda_pct,30,42.6821,
+UDP 64 B matriz–filial 2: vazão (Mbit/s) / perda,A,matriz-filial2|udp|64|vazao_mbps,30,5.1466,1
+UDP 64 B matriz–filial 2: vazão (Mbit/s) / perda,A,matriz-filial2|udp|64|perda_pct,30,42.8033,1
+UDP 64 B matriz–filial 2: vazão (Mbit/s) / perda,B1,matriz-filial2|udp|64|vazao_mbps,30,5.1572,1
+UDP 64 B matriz–filial 2: vazão (Mbit/s) / perda,B1,matriz-filial2|udp|64|perda_pct,30,42.6867,1
+UDP 64 B matriz–filial 2: vazão (Mbit/s) / perda,B2,matriz-filial2|udp|64|vazao_mbps,30,3.2443,7.939e-115
+UDP 64 B matriz–filial 2: vazão (Mbit/s) / perda,B2,matriz-filial2|udp|64|perda_pct,30,63.9423,1.589e-114
+"CPU do switch de núcleo, TCP na LAN",0,LAN-matriz|tcp||cpu_pct:SW-CORE,30,50.9367,
+"CPU do switch de núcleo, TCP na LAN",A,LAN-matriz|tcp||cpu_pct:SW-CORE,30,63.4533,8.1e-29
+"CPU do switch de núcleo, TCP na LAN",B1,LAN-matriz|tcp||cpu_pct:SW-CORE,30,64.1100,1
+"CPU do switch de núcleo, TCP na LAN",B2,LAN-matriz|tcp||cpu_pct:SW-CORE,30,63.1933,1
+"CPU do firewall da matriz, TCP na LAN",0,LAN-matriz|tcp||cpu_pct:FW-HQ,30,2.0233,
+"CPU do firewall da matriz, TCP na LAN",A,LAN-matriz|tcp||cpu_pct:FW-HQ,30,1.7733,1
+"CPU do firewall da matriz, TCP na LAN",B1,LAN-matriz|tcp||cpu_pct:FW-HQ,30,53.6533,2.56e-52
+"CPU do firewall da matriz, TCP na LAN",B2,LAN-matriz|tcp||cpu_pct:FW-HQ,30,53.3900,1
+"CPU do firewall da matriz, filial 1–filial 2: TCP / 64 B",0,filial1-filial2|tcp||cpu_pct:FW-HQ,30,1.8033,
+"CPU do firewall da matriz, filial 1–filial 2: TCP / 64 B",0,filial1-filial2|udp|64|cpu_pct:FW-HQ,30,0.4033,
+"CPU do firewall da matriz, filial 1–filial 2: TCP / 64 B",A,filial1-filial2|tcp||cpu_pct:FW-HQ,30,2.0467,1
+"CPU do firewall da matriz, filial 1–filial 2: TCP / 64 B",A,filial1-filial2|udp|64|cpu_pct:FW-HQ,30,2.1133,1
+"CPU do firewall da matriz, filial 1–filial 2: TCP / 64 B",B1,filial1-filial2|tcp||cpu_pct:FW-HQ,30,3.0933,1
+"CPU do firewall da matriz, filial 1–filial 2: TCP / 64 B",B1,filial1-filial2|udp|64|cpu_pct:FW-HQ,30,1.9533,1
+"CPU do firewall da matriz, filial 1–filial 2: TCP / 64 B",B2,filial1-filial2|tcp||cpu_pct:FW-HQ,30,16.0667,1.383e-21
+"CPU do firewall da matriz, filial 1–filial 2: TCP / 64 B",B2,filial1-filial2|udp|64|cpu_pct:FW-HQ,30,39.5367,1.401e-20
+Equipamentos alcançáveis (de 16),0,seguranca/resumo.json,,16,
+Equipamentos alcançáveis (de 16),A,seguranca/resumo.json,,16,
+Equipamentos alcançáveis (de 16),B1,seguranca/resumo.json,,3,
+Equipamentos alcançáveis (de 16),B2,seguranca/resumo.json,,3,
+Serviços expostos (de gerência),0,seguranca/resumo.json,,23 (14),
+Serviços expostos (de gerência),A,seguranca/resumo.json,,23 (14),
+Serviços expostos (de gerência),B1,seguranca/resumo.json,,2 (0),
+Serviços expostos (de gerência),B2,seguranca/resumo.json,,2 (0),
+Servidores alcançáveis (de 2),0,seguranca/resumo.json,,2,
+Servidores alcançáveis (de 2),A,seguranca/resumo.json,,2,
+Servidores alcançáveis (de 2),B1,seguranca/resumo.json,,0,
+Servidores alcançáveis (de 2),B2,seguranca/resumo.json,,0,
+CVEs associadas às versões,0,seguranca/resumo.json,,181,
+CVEs associadas às versões,A,seguranca/resumo.json,,181,
+CVEs associadas às versões,B1,seguranca/resumo.json,,37,
+CVEs associadas às versões,B2,seguranca/resumo.json,,37,
+"Autenticação no portal (ms, mediana)",B1,portal.csv|t_login_ms,30,125.95,
+"Autenticação no portal (ms, mediana)",B2,portal.csv|t_login_ms,30,117.10,
